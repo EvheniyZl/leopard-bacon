@@ -1,0 +1,10 @@
+{
+  "catalogs": {
+    "FLIBUSTA":  { "label": "Флібуста",          "enabled": true, "order": 1, "hosts": ["flibusta.is", "flibusta.site"] },
+    "GUTENBERG": { "label": "Project Gutenberg", "enabled": true, "order": 2, "hosts": ["www.gutenberg.org"] },
+    "LIBGEN":    { "label": "LibGen",            "enabled": true, "order": 3, "hosts": ["libgen.li", "libgen.la"] },
+    "PRIVATE":   { "label": "Телеграм",          "enabled": true, "order": 4 }
+  },
+  "message": null,
+  "flags": {}
+}
